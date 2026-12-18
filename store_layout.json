@@ -1,0 +1,1639 @@
+{
+  "schemaVersion": "1.0.0",
+  "exportedAt": "2026-12-03T17:06:12.046Z",
+  "store": {
+    "interiorWidthMeters": 61.347805,
+    "interiorLengthMeters": 41.2677,
+    "interiorHeightMeters": 5.2,
+    "interiorBounds": {
+      "minX": -26.347805,
+      "maxX": 35,
+      "minZ": -21.8863,
+      "maxZ": 19.3814
+    }
+  },
+  "summary": {
+    "totalAssets": 46,
+    "countsByCategory": {
+      "fridge": 9,
+      "gondola_rack": 24,
+      "produce_stall": 10,
+      "checkout_counter": 3
+    },
+    "originalAssetCount": 11,
+    "duplicatedAssetCount": 35,
+    "deletedOriginalCount": 35,
+    "deletedOriginalUids": [
+      "dup_checkout_counter_mwhzrtro_1",
+      "dup_checkout_counter_mwhzsn0k_2",
+      "dup_fridge_mwhzyrnt_4",
+      "dup_fridge_mwi003sc_5",
+      "dup_fridge_mwi00kb5_6",
+      "dup_fridge_mwi01sxh_7",
+      "dup_fridge_mwi02d6g_8",
+      "dup_fridge_mwi044ng_9",
+      "dup_fridge_mwi04wwn_10",
+      "dup_fridge_mwi05k3f_11",
+      "dup_produce_stall_mwi0fwhw_12",
+      "dup_produce_stall_mwi0g19w_13",
+      "dup_gondola_rack_mwi0hqw3_14",
+      "dup_gondola_rack_mwi0i26j_15",
+      "dup_gondola_rack_mwi0ktuk_16",
+      "dup_gondola_rack_mwi0ljmi_17",
+      "dup_gondola_rack_mwi0lxtm_18",
+      "dup_gondola_rack_mwi0nl2x_19",
+      "dup_gondola_rack_mwi0o8q9_20",
+      "dup_gondola_rack_mwi0s60o_21",
+      "dup_gondola_rack_mwi0sf3z_22",
+      "dup_gondola_rack_mwi0tij3_23",
+      "dup_gondola_rack_mwi0tqr1_24",
+      "dup_gondola_rack_mwi0xklx_25",
+      "dup_gondola_rack_mwi0z9o6_26",
+      "dup_gondola_rack_mwi0zq4e_27",
+      "dup_gondola_rack_mwi13fsc_28",
+      "dup_gondola_rack_mwi13l2k_29",
+      "dup_gondola_rack_mwi13pn2_30",
+      "dup_gondola_rack_mwi18i0y_32",
+      "dup_gondola_rack_mwi19zml_33",
+      "dup_gondola_rack_mwi1c9v1_34",
+      "dup_gondola_rack_mwi1ckih_35",
+      "dup_gondola_rack_mwi1dghr_36",
+      "dup_gondola_rack_mwi1dleo_37"
+    ]
+  },
+  "assets": [
+    {
+      "uid": "produce_stall_watermelon",
+      "assetType": "produce_stall",
+      "label": "WATERMELONS Stall",
+      "displayName": "Produce Stall #1",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_watermelon",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "watermelon",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 7,
+        "y": 0,
+        "z": -16
+      },
+      "rotation": {
+        "x": 0,
+        "y": -3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "produce_stall_lemons",
+      "assetType": "produce_stall",
+      "label": "LEMONS Stall",
+      "displayName": "Produce Stall #2",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_lemons",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "lemons",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 17,
+        "y": 0,
+        "z": -14
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "yDegrees": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "produce_stall_apples",
+      "assetType": "produce_stall",
+      "label": "APPLES Stall",
+      "displayName": "Produce Stall #3",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_apples",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "apples",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": -16
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "produce_stall_carrots",
+      "assetType": "produce_stall",
+      "label": "CARROTS Stall",
+      "displayName": "Produce Stall #4",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_carrots",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "carrots",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 7,
+        "y": 0,
+        "z": -14
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "yDegrees": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "produce_stall_pumpkin",
+      "assetType": "produce_stall",
+      "label": "PUMPKIN Stall",
+      "displayName": "Produce Stall #5",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_pumpkin",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "pumpkin",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 12,
+        "y": 0,
+        "z": -16
+      },
+      "rotation": {
+        "x": 0,
+        "y": -3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "produce_stall_potatoes",
+      "assetType": "produce_stall",
+      "label": "TURNIP Stall",
+      "displayName": "Produce Stall #6",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_potatoes",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "turnip",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 12,
+        "y": 0,
+        "z": -14
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "yDegrees": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "produce_stall_tomatoes",
+      "assetType": "produce_stall",
+      "label": "POTATO Stall",
+      "displayName": "Produce Stall #7",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_tomatoes",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "potatoes",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 17,
+        "y": 0,
+        "z": -16
+      },
+      "rotation": {
+        "x": 0,
+        "y": -3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "produce_stall_oranges",
+      "assetType": "produce_stall",
+      "label": "MANGO Stall",
+      "displayName": "Produce Stall #8",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_produce_stall_oranges",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "mango",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": -14
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "yDegrees": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "fridge_main",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #1",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": 3.75
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "checkout_counter_main",
+      "assetType": "checkout_counter",
+      "label": "Modern Checkout Counter",
+      "displayName": "Checkout Counter #1",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_modern_checkout_counter",
+      "creator": {
+        "functionName": "createModernCheckoutCounter",
+        "module": "src/game/checkoutCounter.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 1,
+        "depth": 1.2
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 17.7814
+      },
+      "rotation": {
+        "x": 0,
+        "y": -3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "gondola_rack_main",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #1",
+      "isOriginal": true,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 23,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_checkout_counter_mwhzrtro_1",
+      "assetType": "checkout_counter",
+      "label": "Modern Checkout Counter",
+      "displayName": "Checkout Counter #2",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_modern_checkout_counter",
+      "creator": {
+        "functionName": "createModernCheckoutCounter",
+        "module": "src/game/checkoutCounter.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 1,
+        "depth": 1.2
+      },
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 17.7814
+      },
+      "rotation": {
+        "x": 0,
+        "y": -3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_checkout_counter_mwhzsn0k_2",
+      "assetType": "checkout_counter",
+      "label": "Modern Checkout Counter",
+      "displayName": "Checkout Counter #3",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_modern_checkout_counter",
+      "creator": {
+        "functionName": "createModernCheckoutCounter",
+        "module": "src/game/checkoutCounter.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 1,
+        "depth": 1.2
+      },
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 17.7814
+      },
+      "rotation": {
+        "x": 0,
+        "y": -3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwhzyrnt_4",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #2",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": 7.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwi003sc_5",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #3",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": 10.75
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwi00kb5_6",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #4",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": 14.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwi01sxh_7",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #5",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": 0.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwi02d6g_8",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #6",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": -3.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwi044ng_9",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #7",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": -6.75
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwi04wwn_10",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #8",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": -10.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_fridge_mwi05k3f_11",
+      "assetType": "fridge",
+      "label": "Commercial Display Fridge",
+      "displayName": "Fridge #9",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_commercial_display_refrigerator",
+      "creator": {
+        "functionName": "createCommercialDisplayRefrigerator",
+        "module": "src/game/commercialRefrigerator.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3.3,
+        "height": 2.5,
+        "depth": 1
+      },
+      "position": {
+        "x": 34,
+        "y": 0,
+        "z": -13.75
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_produce_stall_mwi0fwhw_12",
+      "assetType": "produce_stall",
+      "label": "PEAR Stall",
+      "displayName": "Produce Stall #9",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_produce_stall_oranges",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "pear",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": -3,
+        "y": 0,
+        "z": -14
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "yDegrees": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_produce_stall_mwi0g19w_13",
+      "assetType": "produce_stall",
+      "label": "BANANA Stall",
+      "displayName": "Produce Stall #10",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_produce_stall_apples",
+      "creator": {
+        "functionName": "buildProduceStallFixture",
+        "module": "src/game/world.ts"
+      },
+      "productId": "banana",
+      "dimensionsMeters": {
+        "width": 4.4,
+        "height": 1.7,
+        "depth": 2.2
+      },
+      "position": {
+        "x": -3,
+        "y": 0,
+        "z": -16
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.141593,
+        "z": 0,
+        "yDegrees": 180
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0hqw3_14",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #2",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 23,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0i26j_15",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #3",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 23,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0ktuk_16",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #4",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 19,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0ljmi_17",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #5",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 19,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0lxtm_18",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #6",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 19,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0nl2x_19",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #7",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 5.75,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0o8q9_20",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #8",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 9.75,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0s60o_21",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #9",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 9.75,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0sf3z_22",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #10",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 9.75,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0tij3_23",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #11",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 5.75,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0tqr1_24",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #12",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": 5.75,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0xklx_25",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #13",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -7.5,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0z9o6_26",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #14",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -7.5,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi0zq4e_27",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #15",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -3.5,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi13fsc_28",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #16",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -7.5,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi13l2k_29",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #17",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -3.5,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi13pn2_30",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #18",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -3.5,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi18i0y_32",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #19",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -16.75,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi19zml_33",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #20",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -16.75,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi1c9v1_34",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #21",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -16.75,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi1ckih_35",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #22",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -20.75,
+        "y": 0,
+        "z": 4.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi1dghr_36",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #23",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -20.75,
+        "y": 0,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "uid": "dup_gondola_rack_mwi1dleo_37",
+      "assetType": "gondola_rack",
+      "label": "Double-Sided Gondola Rack",
+      "displayName": "Gondola Rack #24",
+      "isOriginal": false,
+      "sourceAssetId": "fixture_double_sided_gondola_rack",
+      "creator": {
+        "functionName": "createDoubleSidedGondolaRack",
+        "module": "src/game/doubleSidedGondolaRack.ts"
+      },
+      "dimensionsMeters": {
+        "width": 3,
+        "height": 2.2,
+        "depth": 1.5
+      },
+      "position": {
+        "x": -20.75,
+        "y": 0,
+        "z": -2.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.570796,
+        "z": 0,
+        "yDegrees": 270
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    }
+  ],
+  "productScales": {
+    "watermelon": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "lemons": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "apples": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "carrots": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "pumpkin": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "potatoes": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "mango": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "pear": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "banana": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "turnip": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "burger": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "waffles": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "frozen_fish": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "frozen_sausage": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "frozen_cake": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "frozen_cupcake": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "frozen_donut": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "frozen_ice_cream": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "frozen_meat": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "snacks_cheese_doritos": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "snacks_chilli_doritos": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "snacks_ringles": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "snacks_noodles": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "snacks_chocolate": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "snacks_snack_bar": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "drinks_soda": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "drinks_diet_soda": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "drinks_energy_drink": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "drinks_water": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "drinks_orange_juice": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "drinks_coffee": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "household_toilet_paper": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "household_tissue": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "household_bowl": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "household_cezve": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "household_jug": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "household_toaster": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "personal_care_lotion": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "personal_care_perfume": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "personal_care_shampoo": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "personal_care_body_cream": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "personal_care_face_cream": { "x": 1, "y": 1, "z": 1, "uniform": true },
+    "personal_care_face_washer": { "x": 1, "y": 1, "z": 1, "uniform": true }
+  }
+}
